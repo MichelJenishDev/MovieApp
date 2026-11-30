@@ -1,0 +1,124 @@
+*{
+    margin:0;
+}
+body{
+    font-family:sans-serif;
+}
+.navbar{
+     width: 100%;
+     height:52px;
+     background-color:rgb(18, 16, 16);
+}
+.sidebar {
+  width: 50px;
+  height: 100%;
+  background-color: black;
+  color:white;
+  position: fixed;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content:space-around;
+  align-items: center;
+  padding-top: 60px;
+}
+
+.navbar-container{
+     display:flex;
+     align-items:center;
+     padding : 0 50px;
+     height:100%;
+     font-family:'Times New Roman', Times, serif;
+     color:white;
+}
+.logo-container{
+    flex:1;
+    color:rgb(8, 255, 70);
+    font-size: 25px;
+}
+.menubar-container{
+    flex:6;
+    display:flex;
+}
+.homebtn{
+     font-size:2rem;
+     font:bold;
+}
+.menulist-items{
+    margin-right:80px;
+}
+.profile-container{
+    flex: 2;
+   display:flex;
+   align-items:center;
+   padding-right:5px;
+   justify-content:flex-end;
+}
+.profile-text{
+    display:flex;
+    color:white;
+    margin: 0 5px;
+}
+img{
+    height:40px;
+    width:40px;
+    border-radius:50%;
+}
+li{
+    list-style:none;
+}
+.toggle{
+    display:flex;
+    height:20px;
+    width:40px;
+    align-items:center;
+    justify-content:space-around;
+    padding: 0 5px;
+    background-color:green;
+    border-radius:30px;
+}
+.toggle-icon{
+    color:black;
+}
+.toggle-ball {
+  width: 18px;
+  height: 18px;
+  background-color: rgb(244, 8, 8);
+  position: absolute;
+  right: 1px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 1s ease all;
+}
+.container{
+    background-color:rgb(23, 7, 15);
+    height:100vh;
+   
+}
+.content-container{
+     margin-left:50px;
+}
+.featured-content{
+     background-color:tomato;
+     height:calc(100%-50vh);
+     background-image: linear-gradient(to bottom,rgba(0,0,0,0), #151515), url('mov.jpg');
+      background-size: cover;
+      color:white;
+    font-size:3rem;
+    background-position: center center;
+    min-height: 50vh;
+}
+.logo{
+    height:200px;
+    width:200px;
+    margin:30px 40px;
+}
+#watch{
+     background-color:rgb(49, 226, 9);
+     border-radius: 20%;
+     border: solid black 2px;
+     height: 50px;
+     width: 60px;
+     margin-left: 40px;
+     cursor: pointer;
+}
