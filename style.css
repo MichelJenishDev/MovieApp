@@ -92,7 +92,9 @@ li{
 }
 .container{
     background-color:rgb(23, 7, 15);
-    height:100vh;
+    min-height:calc(100vh-50px);
+    width:100%;
+    color:white;
    
 }
 .content-container{
@@ -106,7 +108,7 @@ li{
       color:white;
     font-size:3rem;
     background-position: center center;
-    min-height: 50vh;
+    
 }
 .logo{
     height:200px;
@@ -121,4 +123,25 @@ li{
      width: 60px;
      margin-left: 40px;
      cursor: pointer;
+}
+.movie-list-container{
+     padding : 20px;
+}
+.movie-list{
+    display: flex;
+    align-items:center;
+    height: 350px;
+}
+.movie-list-items{
+     margin-right: 30px;
+}
+.movie-list-items:hover .movie-list-img{
+     transform: scale(1.2);
+}
+.movie-list-img{
+     height: 300px;
+     width: 300px;
+     border-radius: 4%;
+   
+     transition: transform 1s;
 }
