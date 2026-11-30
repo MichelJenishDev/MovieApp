@@ -4,6 +4,7 @@
         <title>Movies Website - TamilMovies 2k26</title>
         <link rel="stylesheet" href="style.css">
          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css">
+        <script src="script.js" defer></script>
     </head>
     <body>
          <div class="navbar">
@@ -44,50 +45,248 @@
                 <div class="featured-content">
                      <img src="logo.png" alt="" class="logo">
                      <p>The official Movie Page for all Tamil New Movies , all movies available in one Place.</p>
-                     <button id="watch">Watch</button>
+                     <button id="movie-watch">Watch</button>
                 </div>
                 <div class="movie-list-container">
                     <h1 class="movie-list-title">NEW RELEASES </h1>
                     <br>
-                     <div class="movielist-wrapper">
-                        <div class="movie-list">
+                     <div class="movie-list-slider">
+                        <button class="slider-arrow slider-arrow-left" type="button" aria-label="Previous movies">
+                            <i class="fas fa-chevron-left" aria-hidden="true"></i>
+                        </button>
+                        <div class="movielist-wrapper">
+                          <div class="movie-list">
                             <div class="movie-list-items">
                                 <img class="movie-list-img" src="movies/scene.jpg" alt="">
+                                <span class="movie-list-item-title">Scene</span>
                                 <p>Scene(2026) - suriya,nazriya & Naslen/ crime triller </p>
                                 <button class="movie-watch">Watch Now</button>
         
                             </div>
                             <div class="movie-list-items">
                                 <img class="movie-list-img" src="movies/vas.jpg" alt="">
+                                  <span class="movie-list-item-title">Scene</span>
                                 <p>Viswanath & Sons(2026) - suriya,Mamitha baiju,radhika sarthkumar/family entertainer </p>
                                 <button class="movie-watch">Watch Now</button>
         
                             </div>
                             <div class="movie-list-items">
                                 <img class="movie-list-img" src="movies/krr.jpg" alt="">
+                                  <span class="movie-list-item-title">Karrupu</span>
                                 <p>Karrupu(2026) - suriya,Trisha ,RJB/god mode film/crime </p>
                                 <button class="movie-watch">Watch Now</button>
         
                             </div>
                             <div class="movie-list-items">
                                 <img class="movie-list-img" src="movies/blast.jpg" alt="">
+                                  <span class="movie-list-item-title">blast</span>
                                 <p>blast(2026) - Arjun,prethi Mukundhan Action/drama</p>
                                 <button class="movie-watch">Watch Now</button>
         
                             </div>
                             <div class="movie-list-items">
                                 <img class="movie-list-img" src="movies/goat.jpg" alt="">
+                                  <span class="movie-list-item-title">GOAT</span>
                                 <p>goat(2026) - Thalapathy vijay,prabhu Deva,prasanth/ crime triller </p>
                                 <button class="movie-watch">Watch Now</button>
         
                             </div>
                             <div class="movie-list-items">
                                 <img class="movie-list-img" src="movies/jnn.jpg" alt="">
+                                  <span class="movie-list-item-title">JANANAYAGAN</span>
                                 <p>JanaNayagan(2026) - Thalapathy vijay,prabhu Deva,prasanth/ crime triller </p>
                                 <button class="movie-watch">Watch Now</button>
         
                             </div>
+                          </div>
                         </div>
+                        <button class="slider-arrow slider-arrow-right" type="button" aria-label="Next movies">
+                            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                        </button>
+                     </div>
+                </div>
+                <div class="movie-list-container">
+                    <h1 class="movie-list-title">NEW RELEASES </h1>
+                    <br>
+                     <div class="movie-list-slider">
+                        <button class="slider-arrow slider-arrow-left" type="button" aria-label="Previous movies">
+                            <i class="fas fa-chevron-left" aria-hidden="true"></i>
+                        </button>
+                        <div class="movielist-wrapper">
+                          <div class="movie-list">
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/scene.jpg" alt="">
+                                <span class="movie-list-item-title">Scene</span>
+                                <p>Scene(2026) - suriya,nazriya & Naslen/ crime triller </p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/vas.jpg" alt="">
+                                  <span class="movie-list-item-title">Scene</span>
+                                <p>Viswanath & Sons(2026) - suriya,Mamitha baiju,radhika sarthkumar/family entertainer </p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/krr.jpg" alt="">
+                                  <span class="movie-list-item-title">Karrupu</span>
+                                <p>Karrupu(2026) - suriya,Trisha ,RJB/god mode film/crime </p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/blast.jpg" alt="">
+                                  <span class="movie-list-item-title">blast</span>
+                                <p>blast(2026) - Arjun,prethi Mukundhan Action/drama</p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/goat.jpg" alt="">
+                                  <span class="movie-list-item-title">GOAT</span>
+                                <p>goat(2026) - Thalapathy vijay,prabhu Deva,prasanth/ crime triller </p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/jnn.jpg" alt="">
+                                  <span class="movie-list-item-title">JANANAYAGAN</span>
+                                <p>JanaNayagan(2026) - Thalapathy vijay,prabhu Deva,prasanth/ crime triller </p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                          </div>
+                        </div>
+                        <button class="slider-arrow slider-arrow-right" type="button" aria-label="Next movies">
+                            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                        </button>
+                     </div>
+                </div>
+                <div class="featured-content2">
+                     <img src="logo.png" alt="" class="logo">
+                     <p>The official Movie Page for all Tamil New Movies , all movies available in one Place.</p>
+                     <button id="movie-watch">Watch</button>
+                </div>
+                <div class="movie-list-container">
+                    <h1 class="movie-list-title">NEW RELEASES </h1>
+                    <br>
+                     <div class="movie-list-slider">
+                        <button class="slider-arrow slider-arrow-left" type="button" aria-label="Previous movies">
+                            <i class="fas fa-chevron-left" aria-hidden="true"></i>
+                        </button>
+                        <div class="movielist-wrapper">
+                          <div class="movie-list">
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/scene.jpg" alt="">
+                                <span class="movie-list-item-title">Scene</span>
+                                <p>Scene(2026) - suriya,nazriya & Naslen/ crime triller </p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/vas.jpg" alt="">
+                                  <span class="movie-list-item-title">Scene</span>
+                                <p>Viswanath & Sons(2026) - suriya,Mamitha baiju,radhika sarthkumar/family entertainer </p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/krr.jpg" alt="">
+                                  <span class="movie-list-item-title">Karrupu</span>
+                                <p>Karrupu(2026) - suriya,Trisha ,RJB/god mode film/crime </p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/blast.jpg" alt="">
+                                  <span class="movie-list-item-title">blast</span>
+                                <p>blast(2026) - Arjun,prethi Mukundhan Action/drama</p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/goat.jpg" alt="">
+                                  <span class="movie-list-item-title">GOAT</span>
+                                <p>goat(2026) - Thalapathy vijay,prabhu Deva,prasanth/ crime triller </p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/jnn.jpg" alt="">
+                                  <span class="movie-list-item-title">JANANAYAGAN</span>
+                                <p>JanaNayagan(2026) - Thalapathy vijay,prabhu Deva,prasanth/ crime triller </p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                          </div>
+                        </div>
+                        <button class="slider-arrow slider-arrow-right" type="button" aria-label="Next movies">
+                            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                        </button>
+                     </div>
+                </div>
+                <div class="featured-content3">
+                     <img src="logo.png" alt="" class="logo">
+                     <p>The official Movie Page for all Tamil New Movies , all movies available in one Place.</p>
+                     <button id="movie-watch">Watch</button>
+                </div>
+                <div class="movie-list-container">
+                    <h1 class="movie-list-title">NEW RELEASES </h1>
+                    <br>
+                     <div class="movie-list-slider">
+                        <button class="slider-arrow slider-arrow-left" type="button" aria-label="Previous movies">
+                            <i class="fas fa-chevron-left" aria-hidden="true"></i>
+                        </button>
+                        <div class="movielist-wrapper">
+                          <div class="movie-list">
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/scene.jpg" alt="">
+                                <span class="movie-list-item-title">Scene</span>
+                                <p>Scene(2026) - suriya,nazriya & Naslen/ crime triller </p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/vas.jpg" alt="">
+                                  <span class="movie-list-item-title">Scene</span>
+                                <p>Viswanath & Sons(2026) - suriya,Mamitha baiju,radhika sarthkumar/family entertainer </p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/krr.jpg" alt="">
+                                  <span class="movie-list-item-title">Karrupu</span>
+                                <p>Karrupu(2026) - suriya,Trisha ,RJB/god mode film/crime </p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/blast.jpg" alt="">
+                                  <span class="movie-list-item-title">blast</span>
+                                <p>blast(2026) - Arjun,prethi Mukundhan Action/drama</p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/goat.jpg" alt="">
+                                  <span class="movie-list-item-title">GOAT</span>
+                                <p>goat(2026) - Thalapathy vijay,prabhu Deva,prasanth/ crime triller </p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                            <div class="movie-list-items">
+                                <img class="movie-list-img" src="movies/jnn.jpg" alt="">
+                                  <span class="movie-list-item-title">JANANAYAGAN</span>
+                                <p>JanaNayagan(2026) - Thalapathy vijay,prabhu Deva,prasanth/ crime triller </p>
+                                <button class="movie-watch">Watch Now</button>
+        
+                            </div>
+                          </div>
+                        </div>
+                        <button class="slider-arrow slider-arrow-right" type="button" aria-label="Next movies">
+                            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                        </button>
                      </div>
                 </div>
               </div>
